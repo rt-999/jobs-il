@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>משרות הייטק בישראל</title>
+<meta name="claude:search" content="לוח משרות בעברית לתחום ההייטק בישראל עם מסננים לפי קטגוריה, ותק, שפות תכנות והיברידיות, והתאמה אוטומטית של קורות חיים למשרות באחוזים. כרגע מציג נתוני דוגמה. דומה לאתרי דרושים ולמאגרי משרות.">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f6;--fg:#1b2733;--mut:#5f6f7e;--card:#fff;--line:#d5dee7;--navy:#1f3a5f;--navyfg:#fff;--teal:#23707d;--tealbg:#e3f1f3;--gold:#a8741a;--goldbg:#f7eed9;--green:#1f7a4d;--greenbg:#e1f2e9;--slate:#64748b;--slatebg:#e8edf2;--miss:#9a4a3a;--missbg:#f6e7e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1720;--fg:#e6edf3;--mut:#93a3b3;--card:#17212c;--line:#2a3846;--navy:#16293f;--teal:#6cc3d1;--tealbg:#16343a;--gold:#e0b25c;--goldbg:#3a2f17;--green:#5fcf98;--greenbg:#173626;--slate:#9fb0c0;--slatebg:#223040;--miss:#e49a8a;--missbg:#3a2220}}
+:root[data-theme=dark]{--bg:#0f1720;--fg:#e6edf3;--mut:#93a3b3;--card:#17212c;--line:#2a3846;--navy:#16293f;--teal:#6cc3d1;--tealbg:#16343a;--gold:#e0b25c;--goldbg:#3a2f17;--green:#5fcf98;--greenbg:#173626;--slate:#9fb0c0;--slatebg:#223040;--miss:#e49a8a;--missbg:#3a2220}
+*,*:before,*:after{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font:16px/1.55 Heebo,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+.top{background:var(--navy);color:var(--navyfg)}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.top .wrap{padding-top:26px;padding-bottom:22px}h1{margin:0;font-size:1.9rem;font-weight:800}.sub{opacity:.8;margin-top:2px}
+.cv{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:8px;margin:-14px 0 18px;padding:16px;display:grid;gap:12px}
+.cv h2{margin:0;font-size:1.1rem}.cv p{margin:0;color:var(--mut);font-size:.9rem}
+textarea{width:100%;min-height:84px;border:1px solid var(--line);border-radius:6px;padding:10px;background:var(--bg);color:var(--fg);font:inherit;resize:vertical}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+button.p,label.f{border:0;border-radius:6px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.p{background:var(--teal);color:#fff}label.f{background:var(--tealbg);color:var(--teal)}
+button.g{border:1px solid var(--line);background:none;color:var(--mut);border-radius:6px;padding:7px 12px;font:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,.job:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+#prof{font-size:.92rem}#prof b{color:var(--teal)}
+main{display:grid;grid-template-columns:250px 1fr;gap:20px;padding-bottom:60px}
+@media(max-width:780px){main{grid-template-columns:1fr}}
+aside{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:14px;align-self:start}
+aside label.t{display:block;font-weight:700;font-size:.9rem;margin:12px 0 4px;color:var(--navy)}
+@media(prefers-color-scheme:dark){aside label.t{color:var(--teal)}}
+select,input[type=search]{width:100%;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{border:1px solid var(--line);background:none;color:var(--fg);border-radius:14px;padding:2px 10px;font:inherit;font-size:.82rem;cursor:pointer}
+.chips button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+#meta{color:var(--mut);margin:0 0 10px;font-size:.92rem}
+.job{display:grid;grid-template-columns:1fr auto;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px;color:inherit;text-decoration:none;border-right:4px solid var(--line)}
+.job.hi{border-right-color:var(--green)}.job.mid{border-right-color:var(--gold)}
+.job:hover{border-color:var(--teal)}.job h3{margin:0;font-size:1.05rem}.row{color:var(--mut);font-size:.86rem}
+.tags{margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}.tags span{font-size:.76rem;border-radius:4px;padding:0 7px;background:var(--slatebg);color:var(--slate)}
+.tags .k{background:var(--tealbg);color:var(--teal);font-weight:600}.tags .m{background:var(--missbg);color:var(--miss)}.tags .lv{background:var(--goldbg);color:var(--gold)}
+.new{color:var(--green);font-weight:700}
+.pct{min-width:62px;text-align:center;border-radius:8px;padding:6px 4px;font-weight:800;font-size:1.25rem;line-height:1.1;align-self:start}
+.pct small{display:block;font-weight:500;font-size:.68rem}
+.pct.hi{background:var(--greenbg);color:var(--green)}.pct.mid{background:var(--goldbg);color:var(--gold)}.pct.lo{background:var(--slatebg);color:var(--slate)}
+.demo{background:var(--goldbg);color:var(--gold);padding:7px 20px;font-size:.88rem;text-align:center}
+#scan{margin:0 0 12px;padding:10px 14px;border-radius:8px;border:1px solid var(--line);border-right:4px solid var(--gold);background:var(--goldbg);color:var(--fg);font-size:.92rem}
+#scan.err{border-right-color:var(--miss);background:var(--missbg)}#scan details{margin-top:6px}#scan li{font-size:.85rem}#scan button{margin-top:8px}
+.ck{display:flex;gap:6px;align-items:flex-start;font-size:.86rem;margin:4px 0}.tags .w{background:var(--goldbg);color:var(--gold)}.why{margin-top:6px;font-size:.82rem;color:var(--mut)}
+#empty{padding:30px;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><h1>משרות פיתוח, תשתיות ובדיקות בישראל</h1><div class="sub">מכל לוחות הקריירה והחברות במקום אחד, עם התאמה אישית לקורות החיים שלך</div></div></div>
+<div id="demo" class="demo" hidden>נתוני דוגמה להמחשת העיצוב. הקישורים לא פעילים.</div>
+<div class="wrap">
+<section class="cv" aria-labelledby="cvh">
+<h2 id="cvh">התאמה לקורות חיים</h2>
+<p>הדביקו את הטקסט או העלו קובץ (PDF, Word או טקסט). הקריאה מתבצעת בדפדפן שלכם, ושום דבר לא נשלח החוצה. ההתאמה היא אומדן בלבד, ולא הסתברות להתקבל לעבודה.</p>
+<textarea id="cvt" placeholder="הדביקו כאן את קורות החיים…"></textarea>
+<div class="bar"><button class="p" id="go">מצא משרות מתאימות</button><label class="f">העלאת קובץ<input id="file" type="file" accept=".pdf,.docx,.txt" hidden></label><button class="g" id="clr" hidden>נקה</button><span id="prof"></span></div>
+</section>
+<main>
+<aside>
+<input id="q" type="search" placeholder="חיפוש: חברה, תפקיד, טכנולוגיה" aria-label="חיפוש">
+<label class="t" for="min">התאמה מינימלית</label><select id="min" disabled><option value="0">הכל</option><option value="40">40% ומעלה</option><option value="60">60% ומעלה</option><option value="75">75% ומעלה</option></select>
+<label class="t" for="cat">קטגוריה</label><select id="cat"></select>
+<label class="t" for="lvl">רמת ותק</label><select id="lvl"><option value="">הכל</option><option>Junior</option><option>Mid</option><option>Senior</option></select>
+<label class="t" for="yrs">שנות ניסיון נדרשות</label><select id="yrs"><option value="">הכל</option><option value="1">עד שנה</option><option value="3">עד 3</option><option value="5">עד 5</option><option value="8">עד 8</option></select>
+<label class="t" for="wm">אופן עבודה</label><select id="wm"><option value="">הכל</option><option>Remote</option><option>Hybrid</option><option>Onsite/Unspecified</option></select>
+<label class="t" for="src">מקור</label><select id="src"></select>
+<label class="t" for="age">פורסמה</label><select id="age"><option value="">בכל זמן</option><option value="1">24 שעות</option><option value="7">שבוע</option><option value="30">חודש</option></select>
+<label class="t">הצג גם</label><label class="ck"><input type="checkbox" id="unv"> משרות שמיקומן לא אומת</label><label class="ck"><input type="checkbox" id="nov"> משרות ללא ניסיון מצוין (כשמסננים לפי ניסיון)</label>
+<label class="t">שפות וטכנולוגיות</label><div class="chips" id="langs"></div>
+</aside>
+<section aria-live="polite"><div id="scan" hidden></div><p id="meta">טוען…</p><div id="list"></div></section>
+</main></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);let jobs=[],langs=new Set(),cv=null,upd=null;
+const SK={"Python":/\bpython\b|פייתון/i,"JavaScript":/\bjavascript\b|\bjs\b/i,"TypeScript":/\btypescript\b/i,"React":/\breact\b/i,"Node.js":/\bnode(\.js)?\b/i,"Java":/\bjava\b(?!script)/i,"Kotlin":/\bkotlin\b/i,"C#":/c#|\.net\b/i,"C++":/c\+\+/i,"Go":/\bgolang\b|\bgo\b/i,"Rust":/\brust\b/i,"PHP":/\bphp\b/i,"Ruby":/\bruby\b/i,"Swift":/\bswift\b/i,"Scala":/\bscala\b/i,"SQL":/\bsql\b/i,"Terraform":/terraform/i,"Kubernetes":/kubernetes|\bk8s\b/i,"AWS":/\baws\b/i,"Azure":/\bazure\b/i,"GCP":/\bgcp\b|google cloud/i};
+const CC=[["Full Stack",/full.?stack|פול.?סטאק/gi],["Frontend",/front.?end|פרונט/gi],["Backend",/back.?end|בק.?אנד|צד שרת/gi],["DevOps / תשתיות",/devops|sre|kubernetes|terraform|infrastructure|דבאופס|תשתיות/gi],["QA / בדיקות",/\bqa\b|automation|selenium|test|בדיקות|אוטומציה/gi],["Data / ML",/data (engineer|scien)|machine learning|\bml\b|דאטה/gi],["Mobile",/android|\bios\b|mobile|אנדרואיד/gi],["Security",/security|cyber|סייבר|אבטחה/gi],["Embedded / Hardware",/embedded|firmware|fpga|asic|vlsi/gi],["Management",/team lead|engineering manager|ראש צוות|מנהל/gi]];
+const S=[["Senior Full Stack Developer","Wix","Tel Aviv","Greenhouse",["Full Stack"],["TypeScript","React","Node.js"],"Senior",5,"Hybrid",0],["Backend Engineer","monday.com","Tel Aviv","Greenhouse",["Backend"],["Node.js","TypeScript","AWS"],"Mid",3,"Hybrid",1],["DevOps Engineer","Wiz","Tel Aviv","Ashby",["DevOps / תשתיות"],["Kubernetes","Terraform","AWS","Go"],"Senior",5,"Hybrid",1],["QA Automation Engineer","Matrix","Haifa","Site: Matrix",["QA / בדיקות"],["Python","SQL"],"Mid",2,"Onsite/Unspecified",2],["Junior Frontend Developer","Fiverr","Tel Aviv","Greenhouse",["Frontend"],["JavaScript","React"],"Junior",null,"Hybrid",2],["Chip Design Verification Engineer","NVIDIA","Yokneam","Workday",["Embedded / Hardware"],["C++","Python"],"Mid",3,"Onsite/Unspecified",3],["Data Engineer","Taboola","Netanya","Greenhouse",["Data / ML"],["Python","SQL","Scala"],"Mid",3,"Hybrid",4],["Linux Kernel Engineer","Intel","Haifa","Workday",["Backend"],["C++"],"Senior",6,"Onsite/Unspecified",5],["Application Security Engineer","CyberArk","Petah Tikva","Greenhouse",["Security"],["Python","Java"],"Senior",4,"Hybrid",6],["Senior Java Developer","Malam Team","Ramat Gan","Site: Malam Team",["Backend"],["Java","SQL"],"Senior",5,"Hybrid",7],["Android Developer","Lemonade","Tel Aviv","Greenhouse",["Mobile"],["Kotlin"],"Mid",3,"Hybrid",9],["Platform Engineer","Remotive","Remote – Worldwide","Remotive",["DevOps / תשתיות"],["Go","Kubernetes","GCP"],"Senior",5,"Remote",12],["Software Student","NVIDIA","Tel Aviv","Workday",["Backend"],["Python","C++"],"Junior",null,"Hybrid",14],[".NET Team Lead","Elad Software","Rishon LeZion","Site: Elad Software",["Management","Backend"],["C#","Azure","SQL"],"Senior",7,"Hybrid",20]].map(([title,company,location,source,categories,languages,level,years,workMode,ago])=>({title,company,location,source,categories,languages,level,years,workMode,url:"#",posted:new Date(Date.now()-ago*864e5).toISOString().slice(0,10)}));
+const days=d=>Math.max(0,Math.floor((Date.now()-new Date(d))/864e5));
+const ago=d=>{const n=days(d);return n<1?"היום":n==1?"אתמול":`לפני ${n} ימים`};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function fill(sel,v,all){sel.innerHTML=`<option value="">${all}</option>`+v.map(x=>`<option>${esc(x)}</option>`).join("")}
+function analyze(t){const skills=Object.keys(SK).filter(k=>k=="Go"?/\bgolang\b|\bgo\b(?= ?(developer|engineer|backend|,|\)))/i.test(t):SK[k].test(t));
+ const cats=CC.map(([n,r])=>[n,(t.match(r)||[]).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+ let y=null;for(const m of t.matchAll(/(\d{1,2})\+?\s*(?:years|yrs|שנות|שנים)/gi))y=Math.max(y||0,+m[1]);return{skills,cats,years:y}}
+const wk=j=>j.yearsMin!=null&&j.yearsKind!="preferred";
+function score(j){const c=cv,req=j.languages||[],nice=j.languagesNice||[],conf=[];
+ const have=req.filter(x=>c.skills.includes(x)),miss=req.filter(x=>!c.skills.includes(x)),nh=nice.filter(x=>c.skills.includes(x));
+ let sk=null;if(req.length)sk=(have.length+.3*nh.length)/(req.length+.3*nice.length);else conf.push("לא צוינו טכנולוגיות במשרה");
+ const top=c.cats.slice(0,2),ct=j.categories[0]=="לא ידוע"?null:j.categories.includes(top[0])?1:j.categories.some(x=>top.includes(x))?.6:j.categories.some(x=>c.cats.includes(x))?.25:0;
+ if(ct==null)conf.push("תחום המשרה לא זוהה");
+ let lv=null,lvTxt="";
+ if(c.years==null)conf.push("בקורות החיים לא צוינו שנות ניסיון");
+ else if(wk(j)){lv=c.years>=j.yearsMin?1:Math.max(0,1-(j.yearsMin-c.years)*.3);lvTxt=`נדרש ${j.yearsMin}+ שנים, בקורות החיים ${c.years}`}
+ else conf.push("במשרה לא צוין ניסיון נדרש");
+ const parts=[[sk,.5],[ct,.25],[lv,.25]].filter(p=>p[0]!=null),w=parts.reduce((a,p)=>a+p[1],0)||1;
+ let pct=Math.round(100*parts.reduce((a,p)=>a+p[0]*p[1],0)/w);
+ if(req.length&&!have.length)pct=Math.min(pct,35);if(sk==null)pct=Math.min(pct,50);
+ return{pct,have,miss,nh,lvTxt,conf}}
+const pubTxt=j=>j.publishedAt?ago(j.publishedAt):`תאריך פרסום לא ידוע · נראתה לראשונה ${ago(j.firstSeen)}`;
+function render(){
+ const q=$("q").value.toLowerCase(),C=$("cat").value,L=$("lvl").value,Y=+$("yrs").value,W=$("wm").value,SR=$("src").value,A=+$("age").value,M=+$("min").value,UV=$("unv").checked,NO=$("nov").checked;
+ let r=jobs.filter(j=>j.status!="unavailable"&&(UV||j.verified!==false)&&(!q||(j.title+j.company+j.languages.join(" ")).toLowerCase().includes(q))&&(!C||j.categories.includes(C))&&(!L||j.level==L)
+  &&(!Y||(wk(j)&&j.yearsMin<=Y)||(NO&&!wk(j)))&&(!W||j.workMode==W)&&(!SR||j.source==SR)&&(!A||(j.publishedAt&&days(j.publishedAt)<=A))&&[...langs].every(x=>j.languages.includes(x)));
+ if(cv)r=r.map(j=>({...j,m:score(j)})).filter(j=>j.m.pct>=M).sort((a,b)=>b.m.pct-a.m.pct);
+ else r.sort((a,b)=>(!a.publishedAt-!b.publishedAt)||((b.publishedAt||b.firstSeen||"")>(a.publishedAt||a.firstSeen||"")?1:-1));
+ $("list").innerHTML=r.length?r.slice(0,300).map(j=>{const m=j.m,k=m?m.pct>=75?"hi":m.pct>=50?"mid":"lo":"",n=j.publishedAt?days(j.publishedAt):99;
+  const yt=j.yearsMin!=null?(j.yearsKind=="preferred"?"מועדף ":"נדרש ")+j.yearsMin+"+ שנים":"ניסיון לא צוין";
+  return `<a class="job ${m&&k!="lo"?k:""}" href="${esc(j.url)}" ${j.url=="#"?'onclick="return false"':'target="_blank" rel="noopener"'}><div><h3>${esc(j.title)}</h3>
+  <div class="row">${esc(j.company)} · ${esc(j.location)} · <span class="${n<=2?"new":""}">${pubTxt(j)}</span> · ${esc(j.source)}${j.alsoOn&&j.alsoOn.length?" (גם ב-"+esc(j.alsoOn.join(", "))+")":""}</div>
+  <div class="tags"><span class="lv">${j.level} · ${yt}</span><span>${j.workMode}</span>${j.verified===false?'<span class="w">מיקום לא אומת</span>':""}${j.status=="unknown"?'<span class="w">זמינות לא ידועה</span>':""}${j.categories.map(x=>`<span>${esc(x)}</span>`).join("")}${m?m.have.map(x=>`<span class="k">✓ ${x}</span>`).join("")+m.nh.map(x=>`<span class="k">✓ ${x} (יתרון)</span>`).join("")+m.miss.map(x=>`<span class="m">חסר: ${x}</span>`).join(""):j.languages.map(x=>`<span>${x}</span>`).join("")+j.languagesNice.map(x=>`<span>${x} (יתרון)</span>`).join("")}</div>
+  ${m&&(m.lvTxt||m.conf.length)?`<div class="why">${m.lvTxt?esc(m.lvTxt)+". ":""}${m.conf.length?"ביטחון נמוך: "+esc(m.conf.join(", ")):""}</div>`:""}</div>
+  ${m?`<div class="pct ${k}">${m.pct}%<small>אומדן</small></div>`:""}</a>`}).join(""):`<div id="empty">אין משרות שמתאימות למסננים. נסו להסיר מסנן.</div>`;
+ $("meta").textContent=`${r.length} משרות מתוך ${jobs.length}${upd?" · עודכן "+upd.toLocaleString("he-IL"):""}${cv?" · ממוין לפי אומדן התאמה":""}`}
+function runCV(t){if(t.trim().length<30){$("prof").textContent="הטקסט קצר מדי לזיהוי.";return}
+ cv=analyze(t);$("min").disabled=false;$("clr").hidden=false;
+ $("prof").innerHTML=cv.skills.length?`זוהו: <b>${cv.skills.join(", ")}</b>${cv.years!=null?` · עד ${cv.years} שנות ניסיון`:""}`:"לא זוהו טכנולוגיות. בדקו שהטקסט כולל שמות שפות וכלים.";render()}
+$("go").onclick=()=>runCV($("cvt").value);
+$("clr").onclick=()=>{cv=null;$("cvt").value="";$("prof").textContent="";$("min").value=0;$("min").disabled=true;$("clr").hidden=true;render()};
+$("file").onchange=async e=>{const f=e.target.files[0];if(!f)return;$("prof").textContent="קורא קובץ…";try{let t="";
+ if(/\.pdf$/i.test(f.name)){pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";const d=await pdfjsLib.getDocument({data:await f.arrayBuffer()}).promise;for(let i=1;i<=d.numPages;i++)t+=(await(await d.getPage(i)).getTextContent()).items.map(x=>x.str).join(" ")+"\n"}
+ else if(/\.docx$/i.test(f.name))t=(await mammoth.extractRawText({arrayBuffer:await f.arrayBuffer()})).value;else t=await f.text();
+ $("cvt").value=t;runCV(t)}catch(x){$("prof").textContent="לא הצלחתי לקרוא את הקובץ. הדביקו את הטקסט ידנית."}};
+function init(d,demo){jobs=d.map(j=>({verified:true,status:"active",languagesNice:[],...j}));$("demo").hidden=!demo;
+ fill($("cat"),[...new Set(jobs.flatMap(j=>j.categories))].sort(),"הכל");fill($("src"),[...new Set(jobs.map(j=>j.source))].sort(),"הכל");
+ $("langs").innerHTML=[...new Set(jobs.flatMap(j=>j.languages))].sort().map(x=>`<button>${x}</button>`).join("");
+ $("langs").onclick=e=>{if(e.target.tagName!="BUTTON")return;const x=e.target.textContent;langs.has(x)?langs.delete(x):langs.add(x);e.target.classList.toggle("on");render()};
+ document.querySelectorAll("aside select,aside input[type=checkbox],#q").forEach(e=>e.oninput=render);render()}
+function banner(html,err){const b=$("scan");b.className=err?"err":"";b.innerHTML=html;b.hidden=false}
+function demoJobs(){return S.map(j=>({...j,publishedAt:j.posted,firstSeen:j.posted,yearsMin:j.years,yearsKind:"required",demo:true}))}
+function failed(msg){banner(`<b>${esc(msg)}</b><br>המשרות לא עודכנו. זו לא אומרת שאין משרות בשוק.<br><button class="g" id="showdemo">הצג נתוני דוגמה (בדויים) להמחשת העיצוב</button>`,true);
+ $("showdemo").onclick=()=>{$("scan").hidden=true;upd=null;init(demoJobs(),true)};init([],false)}
+function scanInfo(sc){if(!sc)return;const bad=(sc.sources||[]).filter(x=>x.status!="ok");
+ if(sc.status!="ok"||(sc.warnings||[]).length)banner(`<b>סריקה חלקית.</b> ${bad.length} מקורות לא פעלו במלואם. משרות שנמצאו בעבר מהם נשמרו ועלולות להיות לא מעודכנות.
+ ${(sc.warnings||[]).map(w=>"<div>"+esc(w)+"</div>").join("")}<details><summary>פירוט מקורות</summary><ul>${bad.map(x=>`<li>${esc(x.name)}: ${esc(x.status)} (${x.count} משרות)${x.error?" – "+esc(x.error):""}</li>`).join("")}</ul></details>`,false)}
+fetch("jobs.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error("jobs.json לא נמצא");return r.json()}).then(d=>{
+ if(!d||!Array.isArray(d.jobs))throw new Error("jobs.json פגום");
+ if(d.updated)upd=new Date(d.updated);
+ if(!d.jobs.length)return failed("אין עדיין נתונים: הסריקה לא רצה או לא החזירה משרות.");
+ init(d.jobs,false);scanInfo(d.scan)}).catch(e=>failed("לא ניתן לטעון את המשרות: "+e.message));
+</script>
+</body>
+</html>

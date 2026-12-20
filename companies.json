@@ -1,0 +1,206 @@
+{
+ "greenhouse": [
+  "wix",
+  "monday",
+  "taboola",
+  "fiverr",
+  "riskified",
+  "similarweb",
+  "cyberark",
+  "lemonade",
+  "payoneer",
+  "outbrain",
+  "jfrog",
+  "gong",
+  "melio",
+  "snyk",
+  "cato-networks",
+  "cloudflare",
+  "gitlab",
+  "mongodb",
+  "elastic",
+  "canonical"
+ ],
+ "lever": [
+  "paypal",
+  "walkme",
+  "forter",
+  "nice"
+ ],
+ "comeet": [],
+ "ashby": [
+  "wiz"
+ ],
+ "workday": [
+  {
+   "name": "NVIDIA",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "tenant": "nvidia",
+   "site": "NVIDIAExternalCareerSite"
+  },
+  {
+   "name": "Intel",
+   "host": "intel.wd1.myworkdayjobs.com",
+   "tenant": "intel",
+   "site": "External"
+  },
+  {
+   "name": "Salesforce",
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "tenant": "salesforce",
+   "site": "External_Career_Site"
+  },
+  {
+   "name": "Adobe",
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "tenant": "adobe",
+   "site": "external_experienced"
+  },
+  {
+   "name": "Dell",
+   "host": "dell.wd1.myworkdayjobs.com",
+   "tenant": "dell",
+   "site": "External"
+  },
+  {
+   "name": "HP",
+   "host": "hp.wd5.myworkdayjobs.com",
+   "tenant": "hp",
+   "site": "ExternalCareerSite"
+  },
+  {
+   "name": "Qualcomm",
+   "host": "qualcomm.wd5.myworkdayjobs.com",
+   "tenant": "qualcomm",
+   "site": "External"
+  },
+  {
+   "name": "Mastercard",
+   "host": "mastercard.wd1.myworkdayjobs.com",
+   "tenant": "mastercard",
+   "site": "CorporateCareers"
+  },
+  {
+   "name": "Red Hat",
+   "host": "redhat.wd5.myworkdayjobs.com",
+   "tenant": "redhat",
+   "site": "Jobs"
+  },
+  {
+   "name": "Broadcom",
+   "host": "broadcom.wd1.myworkdayjobs.com",
+   "tenant": "broadcom",
+   "site": "External_Career"
+  }
+ ],
+ "html": [
+  {
+   "name": "Matrix",
+   "url": "https://www.matrix.co.il/jobs/",
+   "link_regex": "/jobs/(משרה|%D7%9E%D7%A9%D7%A8%D7%94)/"
+  },
+  {
+   "name": "Malam Team",
+   "url": "https://www.malam.com/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Elad Systems",
+   "url": "https://www.eladsoft.com/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Binat",
+   "url": "https://www.binat.co.il/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Prologic",
+   "url": "https://www.prologic.co.il/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Consist",
+   "url": "https://www.consist.co.il/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Jobiela",
+   "url": "https://jobiela.com/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "TrueJobs",
+   "url": "https://jobs.instasite.space/en",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "DevJobs",
+   "url": "https://www.devjobs.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Secret Hunter",
+   "url": "https://hire.secrethunter.io/jobs/role/software?lang=en",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Yuval HR",
+   "url": "https://yuvalhr.com/jobs",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Geektime",
+   "url": "https://www.geektime.co.il/jobs/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Nisha",
+   "url": "https://www.nisha.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Ethosia",
+   "url": "https://www.ethosia.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "GotFriends",
+   "url": "https://www.gotfriends.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "SQLink",
+   "url": "https://www.sqlink.com/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Experis Israel",
+   "url": "https://experis.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Manpower Israel",
+   "url": "https://www.manpower.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Aman Group",
+   "url": "https://www.aman.co.il/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Ness",
+   "url": "https://www.ness-tech.co.il/careers/",
+   "link_regex": "career|job|position|משר"
+  },
+  {
+   "name": "Codo",
+   "url": "https://www.codo-tech.com/careers/",
+   "link_regex": "career|job|position|משר"
+  }
+ ],
+ "workable": [],
+ "recruitee": [],
+ "smartrecruiters": []
+}
