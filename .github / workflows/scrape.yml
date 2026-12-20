@@ -1,0 +1,33 @@
+name: scrape
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 08:00 Israel (summer) / 07:00 (winter)
+    - cron: "0 14 * * *"  # 17:00 Israel (summer) / 16:00 (winter)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: tests
+        run: python -m unittest discover -s tests -v
+      - name: scrape (fails the run on critical errors; nothing is written then)
+        shell: bash
+        env:
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+        run: python scraper/scrape.py 2>&1 | tee scrape.log
+      - name: validate output
+        run: python -c "import json;d=json.load(open('docs/jobs.json',encoding='utf-8'));assert d['schema']==2 and d['jobs'], 'empty or invalid jobs.json'"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: scrape-log, path: scrape.log }
+      - name: commit
+        run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add docs/jobs.json docs/history
+          git diff --cached --quiet && exit 0
+          git commit -m "update jobs" && git push
